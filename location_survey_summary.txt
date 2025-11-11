@@ -1,0 +1,178 @@
+================================================================================
+Location/Street Assessment Survey Results
+Data Files: 9 file(s)
+Loaded Files: survey_results_20251110_164755.json, survey_results_20251110_164438.json, survey_results_20251110_163732.json, survey_results_20251104_161339.json, survey_results_20251103_135550.json, survey_results_20251028_160945.json, survey_results_20251027_000110.json, survey_results_20251027_000032.json, survey_results_20251026_235956.json
+Total Responses: 9
+================================================================================
+
+
+Question 1: Are there places to sit?
+  Type: yes-no
+  Total Responses: 8
+  Yes: 4 (50.0%)
+  No: 4 (50.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 2: Are there shade trees?
+  Type: yes-no
+  Total Responses: 5
+  Yes: 3 (60.0%)
+  No: 2 (40.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 3: Is there grass, flowers and landscaping?
+  Type: yes-no
+  Total Responses: 3
+  Yes: 3 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 4: Are there awnings, outdoor umbrellas or other shelter from rain and weather?
+  Type: yes-no
+  Total Responses: 2
+  Yes: 0 (0.0%)
+  No: 2 (100.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 5: Are there drinking fountains?
+  Type: yes-no
+  Total Responses: 4
+  Yes: 0 (0.0%)
+  No: 4 (100.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 6: Are there public restrooms?
+  Type: yes-no
+  Total Responses: 2
+  Yes: 0 (0.0%)
+  No: 2 (100.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 7: Is there a transit or bus shelter?
+  Type: yes-no
+  Total Responses: 2
+  Yes: 1 (50.0%)
+  No: 1 (50.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 8: Are there trash receptacles?
+  Type: yes-no
+  Total Responses: 2
+  Yes: 2 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 9: Are buildings and/or homes well-maintained?
+  Type: yes-no
+  Total Responses: 2
+  Yes: 2 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 10: Is there informative signage?
+  Type: yes-no
+  Total Responses: 1
+  Yes: 1 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 11: Is signage well-placed?
+  Type: yes-no
+  Total Responses: 1
+  Yes: 1 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 13: Is there pedestrian-scaled lighting?
+  Type: yes-no
+  Total Responses: 1
+  Yes: 1 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 14: Is there a posted speed limit that seems suitable?
+  Type: yes-no
+  Total Responses: 2
+  Yes: 2 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 15: Is the location/street a safe and appealing destination?
+  Type: impression
+  Total Responses: 2
+  Yes: 2 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 16: Is the location/street a safe and appealing travel route?
+  Type: impression
+  Total Responses: 1
+  Yes: 1 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 17: Does the location/street appear safe for users of all ages, abilities, races, income levels, etc.?
+  Type: impression
+  Total Responses: 1
+  Yes: 1 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 18: Does the location/street appear safe for pedestrians during both day and night?
+  Type: impression
+  Total Responses: 1
+  Yes: 1 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 19: Do pedestrians appear safe from moving vehicles?
+  Type: impression
+  Total Responses: 1
+  Yes: 1 (100.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 0 (0.0%)
+  Unknown: 0 (0.0%)
+
+Question 20: Do pedestrians appear safe from crime, harassment or similar threats?
+  Type: impression
+  Total Responses: 1
+  Yes: 0 (0.0%)
+  No: 0 (0.0%)
+  Unsure: 0 (0.0%)
+  Mixed: 1 (100.0%)
+  Unknown: 0 (0.0%)

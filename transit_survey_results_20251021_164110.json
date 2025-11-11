@@ -1,0 +1,175 @@
+{
+  "export_info": {
+    "export_time": "2025-10-21 16:41:10",
+    "total_responses": 1,
+    "questionnaire_title": "Transit Stop/Station Quality and Safety Survey"
+  },
+  "questionnaire": {
+    "title": "Transit Stop/Station Quality and Safety Survey",
+    "description": "Please evaluate the quality and safety of the transit stop or station you are assessing.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Pedestrians can safely access and depart from the transit stop or station",
+        "type": "yes-no",
+        "keywords": [
+          "access",
+          "depart",
+          "safe",
+          "pedestrians",
+          "entrance",
+          "exit",
+          "walking",
+          "approach"
+        ]
+      },
+      {
+        "id": 2,
+        "question": "The transit stop or station is in a useful location",
+        "type": "yes-no",
+        "keywords": [
+          "location",
+          "useful",
+          "convenient",
+          "accessible",
+          "positioned",
+          "placement",
+          "strategic"
+        ]
+      },
+      {
+        "id": 3,
+        "question": "The transit stop or station protects waiting passengers from moving vehicles",
+        "type": "yes-no",
+        "keywords": [
+          "protects",
+          "waiting",
+          "passengers",
+          "vehicles",
+          "traffic",
+          "safety",
+          "barrier",
+          "protection"
+        ]
+      },
+      {
+        "id": 4,
+        "question": "The transit stop or station has suitable seating for waiting passengers",
+        "type": "yes-no",
+        "keywords": [
+          "seating",
+          "seats",
+          "benches",
+          "waiting",
+          "passengers",
+          "comfortable",
+          "adequate"
+        ]
+      },
+      {
+        "id": 5,
+        "question": "The transit stop or station features shelter from (check all that apply)",
+        "type": "multiple_choice",
+        "options": [
+          "rain",
+          "sun",
+          "heat",
+          "cold",
+          "wind"
+        ],
+        "keywords": [
+          "shelter",
+          "cover",
+          "protection",
+          "weather",
+          "rain",
+          "sun",
+          "heat",
+          "cold",
+          "wind",
+          "awning",
+          "roof"
+        ]
+      },
+      {
+        "id": 6,
+        "question": "The transit stop or station is clean and well-maintained",
+        "type": "yes-no",
+        "keywords": [
+          "clean",
+          "maintained",
+          "maintenance",
+          "hygiene",
+          "tidy",
+          "condition",
+          "upkeep"
+        ]
+      },
+      {
+        "id": 7,
+        "question": "The transit stop or station is well lighted",
+        "type": "yes-no",
+        "keywords": [
+          "lighted",
+          "lighting",
+          "illumination",
+          "bright",
+          "dark",
+          "visibility",
+          "lights"
+        ]
+      },
+      {
+        "id": 8,
+        "question": "The transit stop or station has useful amenities (if yes, describe what they are)",
+        "type": "yes-no-descriptive",
+        "keywords": [
+          "amenities",
+          "facilities",
+          "features",
+          "services",
+          "utilities",
+          "conveniences",
+          "benefits"
+        ]
+      },
+      {
+        "id": 9,
+        "question": "The transit stop or station feels safe from crime",
+        "type": "yes-no",
+        "keywords": [
+          "safe",
+          "crime",
+          "security",
+          "threats",
+          "danger",
+          "vulnerable",
+          "protected"
+        ]
+      },
+      {
+        "id": 10,
+        "question": "I would feel safe and comfortable waiting in this location",
+        "type": "yes-no",
+        "keywords": [
+          "safe",
+          "comfortable",
+          "waiting",
+          "location",
+          "feel",
+          "experience",
+          "atmosphere"
+        ]
+      }
+    ]
+  },
+  "results": [
+    {
+      "timestamp": "2025-10-21 16:40:38",
+      "transcription": "the transit stock has some beautiful art in some useful location and I don't feel safe and comfortable with you in this location",
+      "ai_analysis": "[\n  {\n    \"matched_question_id\": 2,\n    \"matched_question\": \"The transit stop or station is in a useful location\",\n    \"extracted_answer\": \"Yes - the location is described as useful\",\n    \"confidence\": \"high\",\n    \"clarification_needed\": false\n  },\n  {\n    \"matched_question_id\": 8,\n    \"matched_question\": \"The transit stop or station has useful amenities (if yes, describe what they are)\",\n    \"extracted_answer\": \"Yes - the transit stop features beautiful art\",\n    \"confidence\": \"high\",\n    \"clarification_needed\": false\n  },\n  {\n    \"matched_question_id\": 10,\n    \"matched_question\": \"I would feel safe and comfortable waiting in this location\",\n    \"extracted_answer\": \"No - the user explicitly stated they do not feel safe and comfortable\",\n    \"confidence\": \"high\",\n    \"clarification_needed\": false\n  }\n]",
+      "processed": true,
+      "raw_ai_result": "[\n  {\n    \"matched_question_id\": 2,\n    \"matched_question\": \"The transit stop or station is in a useful location\",\n    \"extracted_answer\": \"Yes - the location is described as useful\",\n    \"confidence\": \"high\",\n    \"clarification_needed\": false\n  },\n  {\n    \"matched_question_id\": 8,\n    \"matched_question\": \"The transit stop or station has useful amenities (if yes, describe what they are)\",\n    \"extracted_answer\": \"Yes - the transit stop features beautiful art\",\n    \"confidence\": \"high\",\n    \"clarification_needed\": false\n  },\n  {\n    \"matched_question_id\": 10,\n    \"matched_question\": \"I would feel safe and comfortable waiting in this location\",\n    \"extracted_answer\": \"No - the user explicitly stated they do not feel safe and comfortable\",\n    \"confidence\": \"high\",\n    \"clarification_needed\": false\n  }\n]"
+    }
+  ]
+}

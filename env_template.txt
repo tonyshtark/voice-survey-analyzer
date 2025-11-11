@@ -1,0 +1,6 @@
+# POE API Configuration
+# Get your API key from: https://poe.com/api_key
+# Copy this file to .env and replace with your actual API key
+
+POE_API_KEY=_CC7swdjB9QWZPEdcdg92aIdPpXXfIJg2tfH7_1hKww
+
