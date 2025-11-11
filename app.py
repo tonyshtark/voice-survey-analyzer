@@ -12,7 +12,7 @@ from analyze_location_survey import LocationSurveyAnalyzer
 import glob
 
 # Load environment variables
-load_dotenv()
+load_dotenv() #second edit
 
 # Load questionnaire data
 with open('questionnaire.json', 'r') as f:
